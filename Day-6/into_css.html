@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- google front -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Internal css -->
+    <style>
+      /* universal selectors */
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      /* element selector */
+      h2 {
+        color: blue;
+      }
+      /* class slector */
+      .heading-3 {
+        color: purple;
+      }
+      /* button css */
+      .login-btn {
+        background-color: violet;
+        color: white;
+        border: 2px solid black;
+        border-radius: 5px;
+      }
+      .login-btn:hover {
+        background-color: blue;
+        border: 1px solid blue;
+      }
+      div {
+        background-image: url(/Day-3/assets/dog.png);
+        height: 500px;
+        width: 500px;
+        background-repeat: no-repeat;
+        /* background-repeat: repeat */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Inline css -->
+    <h1 style="color: red">Heading 1</h1>
+    <!-- internal css -->
+    <h2>Heading 2 internal css</h2>
+    <h3 class="heading-3">Heading 3 class selector</h3>
+    <h4 id="heading-3">Heading 4 ID selector</h4>
+    <!-- external css -->
+    <h5 class="excss">heading 5 external css</h5>
+
+    <button class="login-btn">Login</button>
+
+    <div>hello dog</div>
+  </body>
+</html>

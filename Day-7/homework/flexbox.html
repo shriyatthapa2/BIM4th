@@ -1,0 +1,64 @@
+  <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Task</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* Flexbox Container */
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around; /* Try other values: center, space-between */
+        align-items: center; /* Try other values: flex-start, stretch */
+        min-height: 50vh;
+        background-color: #f0f0f0;
+        padding: 20px;
+      }
+
+      .box {
+        background-color: #4a90e2;
+        color: white;
+        padding: 20px;
+        margin: 10px;
+        flex: 1 1 150px;
+        text-align: center;
+      }
+
+      /* Relative and Absolute Positioning */
+      .relative-container {
+        position: relative;
+        height: 200px;
+        margin-top: 40px;
+        background-color: #ddd;
+      }
+
+      .absolute-box {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        background-color: crimson;
+        color: white;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box box1">Box 1</div>
+      <div class="box box2">Box 2</div>
+      <div class="box box3">Box 3</div>
+    </div>
+
+    <div class="relative-container">
+      <div class="absolute-box">I'm absolutely positioned</div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>2025 Flexbox Demo. All rights reserved.</p>
+    </footer>
+    
+  </body>
+</html>
